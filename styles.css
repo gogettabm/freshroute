@@ -1,0 +1,1131 @@
+/*** VSCodeEDU preview fix 
+
+  Purpose:
+  - Fix VSCodeEDU issue that causes a white border to show around
+    the preview window
+
+  When To Modify:
+  - If you change the background color of your webpage, you may need to update this rule too.
+***/
+html {
+    background-color: var(--bg-color);
+    text-align: left;
+    margin-bottom: 30px;
+    padding-top: 20px;
+    scroll-padding-top: 50px;
+    font-family:'Georgia','Times New Roman', Times, serif;
+    scroll-behavior: smooth;
+}
+
+/*** body ***
+  
+  Purpose:
+  - Add style rules for the body of your webpage
+  - This is useful if you want a rule to apply to EVERYTHING on your page
+    - (Tip: You can always override these rules later in the stylesheet)
+
+  When To Modify:
+  - [ ] Project 3 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+body {
+    /* Add a background color or image */
+    background-color: rgb(rgb(42, 99, 127)); /* see bottom of file for color variables */
+
+    /* Customize the default size, color, and font for text*/
+    font-size: 16px;
+    color: var(--accent-color-darkest);
+    font-family: 'Times New Roman', Arial, Helvetica, sans-serif,; /* This tells the browser: "Try to use `Tahoma`, and if you can't find it, use any sans-serif font." */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    
+
+    /* Put space around the edges of the webpage */
+    margin: 0px;
+}
+
+.body.reduce-motion * {
+  animation: none !important;
+  transition: none !important;
+}
+
+/*** Text ***
+  
+  Purpose: 
+  - Add style rules for headings (h1-6),
+    paragraphs (p), links (a), and buttons
+
+  When To Modify:
+  - [X] Project 3 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+h1 { font-family: 'Times New Roman', Times, serif;
+     text-align: center;
+     font-size: 35px;
+     background-color:#e9dfdf;
+     border-radius: 12px;
+     
+    
+}
+
+h2 { font-size: 20px;
+     text-align:center
+
+    
+}
+
+h3 { margin-bottom: 1em;
+     text-align: center;
+     font-family:'Georgia';
+    
+}
+
+ul li {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 600;
+
+}
+
+h4 { text-align: center;
+    
+}
+
+h5 { list-style-type: disc;
+     list-style-position: outside;
+
+}
+
+p {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 600;
+    
+}
+
+a,
+a:visited * { 
+    color:rgb(79, 20, 199);
+    text-decoration: none;
+    
+  
+}
+
+button {
+    /* Example Style, replace with your own! */
+    background-color: green;    /* button color */
+    color: white;               /* text color */
+    border: none;               /* hides the default border */
+    padding: 5px 20px;          /* space between button's text and edge */
+    border-radius: 20px;         /* curved edges instead of square */
+    cursor: pointer;            /* makes the cursor change when over button */
+    text-align:center;
+    font-weight: bold;
+}
+
+button:hover {
+  color: #f8bbd0;
+  text-decoration: underline;
+  background-color: rgb(68, 154, 234);
+    /* Make the button look different when the user hovers over it */
+}
+
+/*** header ***
+  
+  Purpose:
+  - Add style rules for your website's header section
+
+  When To Modify:
+  - [X] Project 3 (REQUIRED FEATURE) 
+  - [ ] Project 4 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+.header-container { /* Example A: This styles elements with class="header" */
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   margin-bottom: 30px;
+   padding-top: 20px; 
+   text-align: center;
+   display: flex;
+   flex-direction: column;
+   margin-top: 10px;
+}
+
+.schedule-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap:1rem;
+  padding:1rem;
+  flex-direction: row;
+  cursor: pointer;
+}
+
+.schedule-item{
+  align-items: center;
+  flex:1;
+  padding: 1.5rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  justify-content: center;
+  flex-direction: column-reverse;
+  font-size: 17px;
+  display: flex;
+  border-radius: 38px;
+  background-color: #825b86;
+  font-weight: 600;
+}
+
+.schedule-item img{
+  width: 95%;             /* or set a fixed size */
+  max-height: 120px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 1.0rem;
+}
+
+.schedule-item h3 {
+  color: rgb(101, 240, 233);
+}
+.schedule-item{
+  font-size: 1rem;
+  text-align: center;
+  color: #0e0e0e;
+  margin: 0;
+}
+
+.header-item:nth-of-type(1){
+ width: 100%;
+
+}
+
+.header-item:nth-of-type(2){
+  width: 100%;
+
+}
+
+.header-img {
+  max-width: 100px;
+
+}
+
+.header-button{
+  background-color: green;
+  text-align:right;
+  font-size: larger;
+
+}
+
+
+
+/*** footer ***
+  
+  Purpose:
+  - Add style rules for your website's footer section
+
+  When To Modify:
+  - [ ] Project 3 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+.footer { /* Example B: This styles elements with class="footer" */
+   position: fixed;
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   background-color: #9ddedc;
+}
+
+.foot-text {
+  margin: 0;
+  padding: 8px;
+  
+}
+
+/*** Navbar [PLACEHOLDER] [ADDED IN UNIT 4] ***/
+
+/*** About Section ***
+  
+  Purpose:
+  - Add style rules for your website's About section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+.navbar > ul {
+    list-style-type: none;
+    overflow: visible;   /* ← changed */
+    position: fixed;
+    margin: 0;
+    top: 0;
+    left: 0;
+    gap: 0.5rem;
+    width: 100%;
+    height: 50px;
+    background-color: rgb(133, 204, 205);
+    display: flex;
+    align-items: center;
+    z-index: 9999;
+    
+}
+
+.navbar ul li {
+    float: left;
+    margin: 0.5px;
+    
+  
+}
+
+.navbar ul li a {
+  display: block;
+  text-decoration: none;
+  color: #1b18d1dc;
+  text-align: left;
+  padding: 30px;
+ 
+  
+}
+
+.navbar ul li a:hover {
+  background-color: rgb(153, 157, 158);
+  text-decoration: wavy;
+  text-decoration-color: blueviolet;
+  margin: 0;
+  padding: 8px;
+  
+  
+}
+
+
+/*** Schedule Section ***
+  
+  Purpose:
+  - Add style rules for your website's Schedule section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+
+/*** Links Section ***
+  
+  Purpose:
+  - Add style rules for your website's Links section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+/*** RSVP Section ***
+
+
+  
+  Purpose:
+  - Add style rules for your website's RSVP form
+
+  When To Modify:
+  - [ ] Project 6 (REQUIRED FEATURE)
+  - [ ] Project 7 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+.error {
+  border-style: solid;
+  border-width: 2px;
+  border: 2px solid red;
+  background-color: rgb(121, 56, 67);
+
+  /* Set border-color and background */
+}
+
+.rsvp-container {
+  font-weight: bold;
+  color: rgb(181, 253, 249);
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 20px;
+  width: 100%;
+  padding-bottom: 50px;
+  justify-content: space-between;
+  margin-top: 1rem;
+  align-items: center;
+  flex-direction: row;
+
+}
+
+#rsvp-form{
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+#rsvp-button {
+  margin-top: 20px;
+}
+
+.rsvp-participants {
+  width: 45%;
+  padding-right: 10px;
+  margin-left: auto;
+  align-self: flex-end;
+  text-align: left;
+  justify-content: space-between;
+  flex: 1;
+  
+}
+
+.form-container {
+  display: flex;
+  width: 50%;
+  flex-direction: column;
+  align-items: column;   /* This centers everything horizontally */
+  justify-content: center !important;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: left;
+  max-width: 1000px;
+  margin-top: 20px;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  flex-wrap: wrap; /* optional: allows it to wrap on smaller screens */
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 120px;
+  max-width: 200px;
+}
+
+.rsvp-state{
+  color: #5c44a3;
+}
+
+.rsvp-name{
+  color: #5c44a3;
+}
+
+.rsvp-para h3{
+  color: rgb(108, 239, 195);
+}
+
+.rsvp-para {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-style: italic;
+  text-align: center;
+  letter-spacing: 0.5px;
+  border-radius: 10px;
+  background-color: #5c44a3;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  padding: 1em;
+  width: 55%;
+  padding-right: 10px;
+ 
+
+ 
+}
+
+.dark-mode ul li {
+  color: #0bdfca;
+}
+
+.dark-mode .rsvp-state {
+  color: lightseagreen;
+
+}
+
+.dark-mode .rsvp-name {
+  color: lightseagreen;
+}
+
+
+/* Add other rsvp-related selectors here */
+/*** Animations [PLACEHOLDER] [ADDED IN UNIT 8] ***/
+
+
+/*** Success Modal  ***
+  
+  Purpose:
+  - Add style rules to your website's pop-up modal, which appears
+    when a user successfully submits the RSVP form
+
+  When To Modify:
+  - [ ] Project 9 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+.animated-img {
+  animation: pulse 2s infinite ease-in-out;
+  transform-origin: center center;
+
+}
+
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.reduce-motion .animated-img {
+  animation: none !important;
+}
+
+.modal {
+  display: none;   /* modal should be hidden by default*/
+  position: fixed; /* modal cannot move around the screen */
+  z-index: 2;
+  border-radius: 10px;      /* modal appears above other elements */ 
+  padding: 2rem;
+  box-sizing: border-box;
+  
+ 
+
+  /* TODO: Make the modal fill the entire screen */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow-y: auto;
+
+  /* Add a semi-transparent background to shadow non-modal elements*/
+  background-color: rgba(0,0,0,0.4); /* 40% opacity black */
+
+  /* Flexbox settings for modal */
+  /* These won't apply until we update "display:" from "hidden" to "flex" in our JS */
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-container {
+    /* Change modal size and spacing here */
+    padding: 50px;
+    width: 70%;
+    
+
+    /* Customize modal style here */
+    background-color: lightsteelblue;
+    color: black;
+    text-align: center;
+    font-size: 1rem;
+    font-family: monospace;
+
+    /* Optional: Use flexbox to customize .modal-item layout */
+    display: flex;
+    
+
+}
+
+.modal-close-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #ff69b4; /* Hot pink, for example */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.modal-img {
+  max-width: 300px;
+  width: 80px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+    /* Optional: Style individual elements within the modal */
+}
+
+
+/* Default dark mode style */
+.dark-mode {
+  background-color: #0e0e0e;
+  color: rgb(255, 255, 255);
+
+}
+.dark-mode html{
+  background-color: rgb(137, 103, 103);
+
+}
+
+.dark-mode .navbar ul {
+  background-color: #0a97e9;
+}
+
+.dark-mode .navbar ul li a {
+  color: #b31cff;
+}
+
+.dark-mode .dropdown-menu {
+  background-color: #0a97e9;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark-mode .rsvp-para {
+  background-color: rgb(232, 186, 72);
+  border-color: rgb(129, 106, 72);
+  color: rgba(129, 58, 33, 0.781);
+  border-radius: 10px;
+ 
+}
+
+.dark-mode .schedule-item{
+  background-color: blanchedalmond;
+}
+
+/* Example: Different dark mode style for h1 */
+.dark-mode h1 {
+    color: rgb(230, 113, 132);
+}
+
+.dark-mode h2 {
+  color: #26affe;
+    
+}
+
+.dark-mode h3 {
+    color: #28eb76;
+
+}
+
+.dark-mode p {
+  color: rgb(194, 110, 255);
+}
+
+/* Example: Different dark mode style for visited links */
+.dark-mode a:visited * {
+  color: rgb(161, 177, 135);
+
+}
+
+#dark-mode.theme-button {
+  background-color: rgb(251, 84, 237);
+  text-decoration:underline;
+  font: 100px;
+  color: #0e0e0e;
+  border-width: 4px;
+  border:groove;
+  border-color: rgb(128, 0, 255);
+  font-weight: bold;
+}
+
+#reduce-motion-btn {
+  background-color: rgb(251, 84, 237);
+  text-decoration:underline;
+  font: 100px;
+  color: #0e0e0e;
+  border-width: 4px;
+  border:groove;
+  border-color: rgb(128, 0, 255);
+  font-weight: bold;
+
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+/* Add style to button */
+#theme-button {
+  background-color: rgb(251, 84, 237);
+  text-decoration:underline;
+  font: 100px;
+  color: #000000;
+  border-width: 4px;
+  border:groove;
+  border-color: rgb(128, 0, 255);
+  font-weight: bold;
+  
+
+}
+
+
+
+
+.fade-in {
+  animation: fadeIn 2s ease-in-out infinite alternate;
+}
+
+/* Customize Dark Mode Theme */
+
+.dark-mode .footer { 
+  background: #0a97e9;
+
+}
+
+.dark-mode .button {
+  background-color: #8a6aeb;
+  color: white;
+  border: 1px solid #666;
+}
+
+/*** Custom Colors (OPTIONAL) ***
+  
+  Purpose:
+  - Use CSS variables to define custom colors for your website
+  - To get you started, we've provided the color scheme used in our example site.
+  - To reference a color variable in your css, use var(--variable-name) in place of a color value
+
+  When To Modify:
+  - [ ] Any time (OPTIONAL)
+***/
+/* Dropdown Menu */
+/* Dropdown Menu */
+
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none !important;
+  position: absolute;
+  top: 50px;
+  left: 0;
+  background-color: #1a5f7a;
+  list-style: none;
+  padding: 5px 0;
+  margin: 0;
+  min-width: 200px;
+  z-index: 9999;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+  border: 2px solid white;
+}
+
+/* Show on hover */
+.dropdown:hover .dropdown-menu {
+  display: block !important;
+}
+
+/* Show on click (JS toggle) */
+.dropdown-menu.show {
+  display: block !important;
+}
+
+.dropdown-menu li {
+  float: none;
+  width: 100%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dropdown-menu li:last-child {
+  border-bottom: none;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 12px 20px;
+  color: white !important;   /* force white text */
+  text-decoration: none;
+  white-space: nowrap;
+  font-weight: bold;
+  font-size: 14px;
+  background-color: transparent;
+}
+
+.dropdown-menu li a:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: white !important;
+  padding: 12px 20px;
+}
+
+/* Arrivals Section */
+.arrivals-section {
+  width: 100%;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #1a5f7a;
+  border-radius: 16px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}
+
+.arrivals-section h2 {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.arrivals-subtext {
+  font-size: 14px;
+  color: #b0e0e6;
+  margin-bottom: 20px;
+}
+
+.arrivals-subtext a {
+  color: #7fffd4;
+}
+
+.arrivals-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.type-btn {
+  background-color: rgba(255,255,255,0.15);
+  color: white;
+  border: 2px solid white;
+  padding: 8px 24px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.type-btn.active {
+  background-color: white;
+  color: #1a5f7a;
+}
+
+.arrivals-input-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+#stop-input {
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: none;
+  font-size: 15px;
+  width: 250px;
+  outline: none;
+}
+
+#arrivals-search-btn {
+  padding: 10px 24px;
+  border-radius: 20px;
+  background-color: #28eb76;
+  color: #0e0e0e;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+#arrivals-search-btn:hover {
+  background-color: #1abc5e;
+}
+
+.arrivals-results {
+  min-height: 60px;
+}
+
+.arrivals-placeholder {
+  color: #b0e0e6;
+  font-style: italic;
+}
+
+.arrivals-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.arrival-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(255,255,255,0.12);
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 15px;
+}
+
+.arrival-route {
+  font-weight: bold;
+  font-size: 18px;
+  color: #7fffd4;
+  min-width: 60px;
+  text-align: left;
+}
+
+.arrival-direction {
+  flex: 1;
+  text-align: center;
+  color: #e0f7fa;
+}
+
+.arrival-time {
+  font-weight: bold;
+  color: #28eb76;
+  min-width: 90px;
+  text-align: right;
+}
+
+.arrivals-error {
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+/* ===== Food Access Resources Section ===== */
+.food-resources-section {
+  width: 100%;
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #2d6a4f;
+  border-radius: 16px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}
+
+.food-resources-section h2 {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.food-subtext {
+  color: #b7e4c7;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.food-zip-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+#zip-input {
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: none;
+  font-size: 15px;
+  width: 220px;
+  outline: none;
+}
+
+#food-search-btn {
+  padding: 10px 24px;
+  border-radius: 20px;
+  background-color: #52b788;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+#food-search-btn:hover {
+  background-color: #40916c;
+  color: white;
+}
+
+.food-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.food-tab {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: 2px solid white;
+  background-color: rgba(255,255,255,0.1);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.food-tab.active {
+  background-color: white;
+  color: #2d6a4f;
+}
+
+.food-panel {
+  min-height: 80px;
+  text-align: left;
+}
+
+.food-placeholder {
+  color: #b7e4c7;
+  font-style: italic;
+  text-align: center;
+}
+
+.food-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.food-result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(255,255,255,0.12);
+  border-radius: 10px;
+  padding: 12px 16px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.food-result-name {
+  font-weight: bold;
+  color: white;
+  font-size: 15px;
+}
+
+.food-result-address {
+  color: #b7e4c7;
+  font-size: 13px;
+  flex-basis: 100%;
+}
+
+.ebt-badge {
+  background-color: #52b788;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.snap-link-card {
+  background-color: rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.snap-link-card p {
+  color: #b7e4c7;
+  margin-bottom: 12px;
+}
+
+.snap-link-card button {
+  background-color: #52b788;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.atlas-card {
+  background-color: rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.atlas-card h3 { color: white; margin-bottom: 12px; }
+
+.atlas-card p {
+  color: #b7e4c7;
+  margin-bottom: 16px;
+  font-style: normal;
+}
+
+.atlas-card button {
+  background-color: #52b788;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.food-error {
+  color: #ff6b6b;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Side-by-side bottom layout */
+.bottom-layout {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+#rsvp {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Override food section to fill right side */
+#food-resources.food-resources-section {
+  flex: 1;
+  min-width: 280px;
+  max-width: none;
+  margin: 0;
+  box-sizing: border-box;
+  align-self: stretch;   /* same height as RSVP */
+}
+
+:root {
+    /* Light Mode */
+    --bg-color: #a6a0cf;
+    --text-color: #231942;
+
+    /* Dark Mode */
+    --bg-color-dark-mode: #3e3377;
+    --text-color-dark-mode: #fff;
+
+    /* Accent Colors */
+    --accent-color-light: #d2cff5;
+    --accent-color-medium: #684fb5;
+    --accent-color-dark: #482f95;
+    --accent-color-darkest: #231942;
+    --accent-color-green: #28eb76;
+
+    /* Error Colors */
+    --error-color: #f8bbd0;
+    --error-color-border: #e63946;
+}

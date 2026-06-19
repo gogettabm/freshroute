@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel= "stylesheet" href= "styles.css" >
+        <title>FreshRoute</title>
+    
+
+    </head>
+    
+    
+    <!-- head
+
+        
+
+        Purpose:
+        - Title used here shows up in the browser tab
+        - Link to the favicon (small image that appears in the browser tab)
+        - Link to the CSS file (used to style the webpage)
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) (favicon)
+        - [ ] Any time after
+        -->
+
+    
+    <body class=" dark-mode">
+    
+        <!-- navbar [PLACEHOLDER] [ADDED IN UNIT 4] -->
+
+        <!-- headings
+
+        Purpose:
+        - Main header section of the webpage
+        - Contains the title, subtitle, image, and key buttons for the webpage
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 3 (REQUIRED FEATURE) 
+        - [ ] Project 4 (REQUIRED FEATURE) 
+        - [ ] Any time after
+        -->
+
+        <div class="header-container">
+            <div class="header-item">
+                <img id="header-img" src="./img/Food Drive Transit.png" width="700">
+            </div>
+            <h1 class= "title">FreshRoute</h1>
+
+            <h2>Mapping Access. Driving Change!</h2>
+
+            <div class="header-item">
+                <h3> Explore the assistances of Fresh Route</h3>
+        
+            </div>
+        </div>
+
+        <div class="navbar">
+           <ul>
+             <li><a href="https://www.codepath.org">About</a></li>
+             <li><a href="#">Home</a></li>
+             <li class="dropdown">
+               <a href="#" class="dropdown-toggle">Transportation ▾</a>
+               <ul class="dropdown-menu">
+                 <li><a href="#arrivals">Arrival Times</a></li>
+                 <li><a href="#">Alerts</a></li>
+                 <li><a href="#">Trip Planner</a></li>
+                 <li><a href="#food-resources">Maps &amp; Schedules</a></li>
+              </ul>
+             </li>
+             <li><a href="#food-resources">Food Access &amp; Resources</a></li>
+             <li><button id="theme-button">Dark Mode</button></li>
+             <li><button id="reduce-motion-btn">Reduce Motion</button></li>
+          </ul>
+      </div>
+
+      <!-- Arrival Times Section -->
+      <div id="arrivals" class="arrivals-section">
+        <h2>🚌 Bus & Train Arrivals</h2>
+        <p class="arrivals-subtext">Find your stop number on the bus/train stop sign or at <a 
+      href="https://www.metro.net" target="_blank">metro.net</a></p>
+
+        <div class="arrivals-toggle">
+          <button id="bus-btn" class="type-btn active">🚌 Bus</button>
+          <button id="rail-btn" class="type-btn">🚆 Train</button>
+        </div>
+
+        <div class="arrivals-input-row">
+          <input type="text" id="stop-input" placeholder="Enter stop number e.g. 2226" />
+          <button id="arrivals-search-btn">Search</button>
+        </div>
+
+        <div id="arrivals-results" class="arrivals-results">
+          <p class="arrivals-placeholder">Enter a stop number above to see live arrivals.</p>
+        </div>
+      </div>
+     
+        
+        <!-- about
+
+        Purpose:
+        - Section for general info about the event
+        - Contains a video, description, and key points about the event
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+       
+        <h2>About Us:🤩</h2>
+        <p>Our mission is to bridge the gap between knowing where healthy grocery options exist and having the means to reach them — especially for underserved communities. By focusing on neighborhood-level detail, we provide real solutions for real people who need access now, not just data. My target users include residents of low-income neighborhoods, individuals who rely on public transportation, and participants in programs like SNAP and WIC.</p>
+
+        <h3>What to Expect‼️</h3>
+        
+        <ul>
+            <li> <b></b> <i>Reliable-realtime transportation</i></li>
+            <li> <b></b> <i>Recommended food choices</i></li>
+            <li> <b></b> <i>Several Grocery stores near you </i></li>
+        </ul>
+
+        <h2>Important Schedule❗️</h2>
+
+        <!-- schedule
+
+        Purpose:
+        - Section for specific info about the event's schedule
+        - Contains images and descriptions of each activity
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after 
+        --> 
+
+        <div class="schedule-container">
+            
+            <div class="schedule-item">
+                <p>This initiative focuses on helping users make informed food choices that support their overall well-being. By providing clear, accessible information and personalized suggestions, it encourages the selection of nutritious options that align with individual health goals. The aim is to empower users to build sustainable eating habits that promote long-term physical and mental health.</p>
+                <img src="./img/Groceries.png" width="200" alt="Description of image"  />
+                <h3>Guiding Users:</h3>
+            </div>
+
+        
+            <div class="schedule-item">  
+                <p>Public transportation plays a vital role in helping individuals and families in low-income communities access fresh, affordable food. Many neighborhoods rely on bus systems as a primary means of travel, especially when grocery stores are located far from residential areas. This guide highlights how local bus routes connect people to essential food resources across different communities and regions.</p>
+                <img alt="Actvity 1" src="./img/Metro Bus.jpg" width="200"/>
+                <h3>Public Transit:</h3>
+            </div>
+           
+            <div class="schedule-item">
+                 <p>We provide tools to help you find affordable food options in your region, including full-service supermarkets, local markets, farmers markets, and discount grocers. You can explore interactive maps and regional listings to discover stores close to your home, work, or bus routes. Our goal is to make it easier for you to access nutritious, budget-friendly food by connecting you to the resources and stores that best fit your needs and lifestyle.</p>
+                <img alt="Actvity 2" src="./img/Market Building.jpeg" width="200"/>
+                <h3>Locations:</h3>
+            </div>
+
+        </div>
+
+        
+
+
+
+
+       
+         <!-- rsvp
+
+        Purpose:
+        - Section for users to sign up for the event
+        - Contains a form for users to input their information, 
+        and a list of other users who have signed up
+
+        When To Modify:
+        - [ ] Project 6 (REQUIRED FEATURE) 
+        - [ ] Project 6 (STRETCH FEATURE) 
+        - [ ] Any time after
+        --> 
+        <div class="bottom-layout"></div>
+
+        <div id="rsvp">
+            <h2>RSVP</h2>
+            <div class="rsvp-container">
+                <div class="rsvp-para">
+                    <h3> 🎉Join Us </h3>
+                    <p> We'd love to see you here. RSVP now and be part of this movement for greater change! Hoping you RSVP, I get an ever better chace of understanding the needs of the community and providig the most helpful tools and resources. </p>
+                    <!-- info goes here -->
+                </div>
+                <div class="rsvp-participants">
+                    <p>🎟️ <span class="rsvp-name">DJ</span> from <span class="rsvp-state">Texas</span> has RSVP'd.</p>
+                    <p>🎟️ <span class="rsvp-name">Amy</span> from <span class="rsvp-state">New York</span> has RSVP'd.</p>
+                    <p>🎟️ <span class="rsvp-name">Teresa</span> from <span class="rsvp-state"> Montana</span> has RSVP'd.</p>
+                    <p id="rsvp-count"> "⭐" + count + " people have RSVP'd to this event!"</p>
+                </div>
+            </div>
+            <div id="food-resources" class="food-resources-section">
+                <h2>🥦 Food Access Resources</h2>
+                <p class="food-subtext">Enter your zip code to find EBT-accepting stores and farmers markets near you.</p>
+
+                <div class="food-zip-row">
+                    <input type="text" id="zip-input" placeholder="Enter zip code e.g. 90001" maxlength="5" />
+                    <button id="food-search-btn">🔍 Search</button>
+                </div>
+
+                <div class="food-tabs">
+                    <button class="food-tab active" data-tab="snap">🏪 SNAP/EBT Stores</button>
+                    <button class="food-tab" data-tab="markets">🌽 Farmers Markets</button>
+                    <button class="food-tab" data-tab="atlas">🗺️ Food Desert Map</button>
+                </div>
+
+                <div id="snap-panel" class="food-panel">
+                    <p class="food-placeholder">Enter a zip code above to find SNAP/EBT-accepting stores near you.</p>
+                </div>
+
+                <div id="markets-panel" class="food-panel" style="display:none;">
+                    <p class="food-placeholder">Enter a zip code above to find farmers markets that accept EBT.</p>
+                </div>
+
+                <div id="atlas-panel" class="food-panel" style="display:none;">
+                <div class="atlas-card">
+                    <h3>🗺️ USDA Food Access Research Atlas</h3>
+                    <p>The USDA Food Access Research Atlas identifies <strong>food deserts</strong> — areas where residents face low income <em>and</em> low access to grocery stores. Use it to see which communities FreshRoute is actively helping.</p>
+                    <button onclick="window.open('https://ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atlas/', '_blank')"></button>
+                    Open Food Desert Map ↗
+                </button>
+               </div>
+              </div>
+             </div>
+         </div>
+
+            <!--- Sign RSVP Form --->
+            
+        <div class="form-row"></div>     
+            <form id="rsvp-form" title="rsvp-form">
+              <div class="form-field">
+                <label for="Name">Name:</label>
+                <input type="text" id="Name" name="Name" placeholder="Enter your Name" required>
+              </div>
+              
+              <div class="form-field">
+                <label for="Email">Email:</label>
+                <input type="Email" id="Email" name="Email" placeholder="Enter your Email" required>
+              </div>
+            
+               <div class="form-field">
+                <label for="City">City:</label>
+                <input type="text" id="City" name="City" placeholder="Enter your City" required>
+               </div>
+                
+                <!-- form inputs go here -->
+            </form>
+            <!-- Submit button -->
+            <button id="rsvp-button">Submit RSVP</button>
+            <div class="participants">
+            <!-- RSVPs go here -->
+            </div>
+                <div id="counter-container">
+                    <p id="rsvp-count">⭐ 3 people have RSVP'd to this event!</p>
+                    </div>
+                <div>
+            </div>      
+        </div>
+
+        <!-- success modal
+
+        Purpose:
+        - Modal that appears when a user successfully signs up for the event
+        - Contains a personalized message and image
+
+        When To Modify:
+        - [ ] Project 9 (REQUIRED FEATURE)
+        - [ ] Project 9 (STRETCH FEATURE) 
+        - [ ] Any time after
+        --> 
+
+        <div id="success-modal" class="modal">
+            <div class="modal-container">
+                <div id="modal-item">
+                   <p id="modal-text">Thank you for signing up! 🎉</p>
+                   <button id="close-modal-btn" class="modal-close-btn">Close</button>
+                </div>
+                <div id="modal-item">
+                    <img class="animated-img" src="img/WooHoo Simpsons.webp" width="200" alt="Thank you for RSVPing!">
+                </div>
+            </div>
+        </div> 
+
+        <!-- links
+
+        Purpose:
+        - Links to other resources related to the event
+
+        When To Modify:
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+
+        <!-- This <a> block is one link.  Copy and paste all 6 lines to create another link.-->
+
+     
+            
+        <!-- footer [PLACEHOLDER] [ADDED IN UNIT 3] -->
+        <div class="footer" href="https://www.codepath.org">
+         
+         <p class="foot-text">
+             <a href="https://www.codepath.org"> Learn more </a>
+              /
+             <a href="https://www.codepath.org"> Our mission </a>
+         </p>
+         
+        </div>
+
+        <script src="index.js"></script>
+
+        <!-- script [PLACEHOLDER] [ADDED IN UNIT 5] -->
+
+    </body>
+</html>
